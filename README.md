@@ -12,14 +12,9 @@ A modern, responsive SaaS-style AI learning companion built with **React**, **Vi
   - **Smart Demo Engine (Zero Setup)**: Works out of the box with curated guides for popular topics plus an intelligent note-parsing synthesizer for custom pasted notes.
   - **Live AI Mode (Optional)**: Connect a Google Gemini or OpenAI API key via `.env` (`VITE_GEMINI_API_KEY` or `VITE_OPENAI_API_KEY`) or directly in the **Configure AI Mode** modal, with automatic graceful fallback if offline.
 
-## Quick Start
+## Deployed Application
 
-```bash
-npm install
-npm run dev
-```
-
-To create a production build:
+**Live Demo:** https://ai-study-buddy-2rhk.onrender.com/
 
 ```bash
 npm run build
